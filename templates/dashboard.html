@@ -1,0 +1,92 @@
+<html>
+
+<head>
+
+    <title>SmartBin Dashboard</title>
+
+    <meta http-equiv="refresh" content="5">
+
+</head>
+
+<body style="
+background:#111827;
+color:white;
+font-family:Arial;">
+
+    <h1 style="
+    text-align:center;
+    padding-top:30px;">
+
+        SmartBin Dashboard
+
+    </h1>
+
+    <div style="
+    width:80%;
+    margin:auto;
+    margin-top:40px;
+    background:#1e293b;
+    padding:30px;
+    border-radius:20px;">
+
+        <h2>
+            Nivel de Basura
+        </h2>
+
+        <h1 style="
+        font-size:60px;">
+
+            {{nivel}}%
+
+        </h1>
+
+        <div style="
+        width:100%;
+        background:#374151;
+        border-radius:20px;">
+
+            <div style="
+            width:{{nivel}}%;
+            background:{{color}};
+            padding:20px;
+            border-radius:20px;
+            text-align:center;
+            font-size:25px;">
+
+                {{nivel}}%
+
+            </div>
+
+        </div>
+
+        <br>
+
+        <h2>
+            Estado Actual
+        </h2>
+
+        <div style="
+        background:{{color}};
+        padding:15px;
+        border-radius:15px;
+        width:200px;
+        text-align:center;
+        font-size:25px;">
+
+            {{estado}}
+
+        </div>
+
+        <br><br>
+
+        <h2>
+            Historial de Datos</h2>
+
+        <img src="/static/grafica.png"
+        width="600">
+
+    </div>
+
+</body>
+
+</html>
